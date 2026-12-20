@@ -1,3 +1,15 @@
+---
+title: Dashboard Keuangan Saham IDX
+emoji: 📊
+colorFrom: indigo
+colorTo: blue
+sdk: gradio
+sdk_version: 6.34.0
+app_file: app.py
+pinned: false
+license: mit
+---
+
 # Dashboard Keuangan dengan Gradio
 
 Dashboard interaktif untuk saham IDX (data lokal: **BBCA** dan **GOTO**): KPI keuangan, candlestick, prediksi arah harga hari berikutnya dengan **Logistic Regression, KNN, dan Random Forest**, perbandingan dengan baseline, simulasi backtest, dan faktor penting. Dibuat untuk UAS Lab Teknologi Keuangan (Universitas Diponegoro).
